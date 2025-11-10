@@ -4,20 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e9ac265b-0287-431c-8468-192d17e54b49" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/GlobalMapRoater.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/application.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/common/config_loader.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/common/constants.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/service/logging_service.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/useful things.txt" afterDir="false" />
+    <list default="true" id="e9ac265b-0287-431c-8468-192d17e54b49" name="Changes" comment="[feature]initial commit">
+      <change afterPath="$PROJECT_DIR$/app/service/google_api_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/service/gps_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/application.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/application.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/common/config_loader.py" beforeDir="false" afterPath="$PROJECT_DIR$/app/common/config_loader.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,6 +26,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Ruangfafa"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Ruangfafa/GlobalMapRoater.git",
+    "accountId": "9974d934-3042-49b6-8763-2793ec2b0146"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 6
 }]]></component>
@@ -77,11 +81,24 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1762811499699</updated>
-      <workItem from="1762811500699" duration="386000" />
+      <workItem from="1762811500699" duration="2329000" />
     </task>
+    <task id="LOCAL-00001" summary="[feature]initial commit">
+      <option name="closed" value="true" />
+      <created>1762811937241</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1762811937241</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="[feature]initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feature]initial commit" />
   </component>
 </project>

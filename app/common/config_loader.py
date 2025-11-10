@@ -9,13 +9,9 @@ else:
 
 load_dotenv(BASE_DIR / ".env")
 
-def get_env_path(key):
-    value = os.getenv(key)
-    if not value:
-        raise RuntimeError(f"Missing environment variable: {key}")
-    return BASE_DIR / value
+GOOGLE_MAP_API_KEY = os.getenv("GOOGLE_MAP_API_KEY")
+
+CUR_POS_LAT_TEST = float(os.getenv("CUR_POS_LAT_TEST"))
+CUR_POS_LON_TEST = float(os.getenv("CUR_POS_LOT_TEST"))
 
 #SAMPLE_CONST = os.getenv("SAMPLE_CONST")
-
-#sample_const_list = os.getenv("ABNORMAL_XPATH")
-#SAMPLE_CONST_LIST= sample_const_list.split("_;_") if sample_const_list else []
