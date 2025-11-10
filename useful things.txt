@@ -11,12 +11,3 @@ to use the venv enviroment
 to pack
 	python -m pip install pyinstaller
 	python -m PyInstaller --onefile -p . app/application.py
-
-xpath checker
-    let snapshot = document.evaluate("", document, null, XPathResult.ORDERED_NODE_SNAPSHOT_TYPE, null);
-    for (let i = 0; i < snapshot.snapshotLength; i++) {
-        let node = snapshot.snapshotItem(i);
-        node.style.border = '2px solid red';
-        node.style.backgroundColor = '#ffffcc';
-        console.log("匹配元素:", node);
-    }
